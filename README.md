@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ewnet Reta</h1>
-<h3 align="center">A passionate fullstack development and in Cybersecurity</h3>
+<h3 align="center">A passionate fullstack development and also in Cybersecurity</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=yinager-reta&label=Profile%20views&color=0e75b6&style=flat" alt="yinager-reta" /> </p>
 
@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **Ethical Hacking and React,python**
 
-- 📫 How to reach me **ewnetreta030@gmai.com**
+- 📫 How to reach me **ewnetreta030@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
